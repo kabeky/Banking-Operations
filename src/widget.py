@@ -18,3 +18,19 @@ def mask_account_card(account_card: str) -> str:
 
 user_input = input("Enter a card number or an account number: ")
 print(mask_account_card(user_input))
+
+
+def get_date(date: str) -> str:
+    """Converts a date string provided by the user."""
+
+    date = str(date)
+    year = date[0:4]
+    month = date[5:7]
+    day = date[8:10]
+    filtered_date = day + "." + month + "." + year
+
+    return filtered_date
+
+
+filtered_date = input("Enter a date: ")
+print(get_date(filtered_date))

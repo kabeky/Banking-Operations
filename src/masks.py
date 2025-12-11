@@ -8,8 +8,8 @@ def get_mask_card_number(card_number: str) -> str:
     return masked_card
 
 
-card_number = input("Enter a card number: ")
-print("Masked number:", get_mask_card_number(card_number))
+# card_number = input("Enter a card number: ")
+# print("Masked number:", get_mask_card_number(card_number))
 
 
 def get_mask_account(account_number: str) -> str:
@@ -18,5 +18,5 @@ def get_mask_account(account_number: str) -> str:
     return "** " + account_number[-4:]
 
 
-account_number = input("Enter an account number: ")
-print("Masked number:", get_mask_account(account_number))
+# account_number = input("Enter an account number: ")
+# print("Masked number:", get_mask_account(account_number))
