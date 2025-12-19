@@ -16,10 +16,6 @@ def mask_account_card(account_card: str) -> str:
     return f"{name} {masked}"
 
 
-user_input = input("Enter a card number or an account number: ")
-print(mask_account_card(user_input))
-
-
 def get_date(date: str) -> str:
     """Converts a date string provided by the user."""
 
@@ -30,7 +26,3 @@ def get_date(date: str) -> str:
     filtered_date = day + "." + month + "." + year
 
     return filtered_date
-
-
-filtered_date = input("Enter a date: ")
-print(get_date(filtered_date))
