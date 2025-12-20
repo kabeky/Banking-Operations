@@ -1,7 +1,11 @@
 from datetime import datetime
+from typing import Any, Dict, List
 
 
-def filter_by_state(list_of_dicts, state="EXECUTED"):
+def filter_by_state(
+    list_of_dicts: List[Dict[str, Any]],
+    state: str = "EXECUTED"
+) -> List[Dict[str, Any]]:
     """Function which accepts a list of dictionaries and an optional value for the key 'state'."""
     filtered_list = []
     for operation in list_of_dicts:
@@ -21,6 +25,9 @@ transactions = [
 print(filter_by_state(transactions))
 
 
-def sort_by_date(list_of_dicts, descending=True):
+def sort_by_date(
+    list_of_dicts: List[Dict[str, Any]],
+    descending: bool = True
+) -> List[Dict[str, Any]]:
     """Sorts a list of dictionaries by the 'date' key."""
     return sorted(list_of_dicts, key=lambda x: datetime.fromisoformat(x["date"]), reverse=descending)
